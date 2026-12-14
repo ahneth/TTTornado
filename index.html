@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>Tic-Tac-Tornado</title>
+<link rel="icon" href="favicon.ico?v=2.0.2" sizes="any" />
+<link rel="icon" href="favicon.svg?v=2.0.2" type="image/svg+xml" />
+<link rel="icon" href="favicon-32.png?v=2.0.2" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2.0.2" sizes="180x180" />
+<link rel="manifest" href="manifest.webmanifest?v=2.0.2" />
+<meta name="theme-color" content="#0c1220" />
+<meta name="application-name" content="Tic-Tac-Tornado" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Tic-Tac-Tornado" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="stylesheet" href="style.css?v=2.0.2" />
+</head>
+<body>
+<header class="scorebar" aria-label="Score">
+  <div class="score score-x"><span class="mark mark-x">X</span><span id="scoreX" class="score-num">0</span></div>
+  <div class="power-wrap" aria-hidden="true">
+    <div class="power-bar"><div id="powerFill" class="power-fill"></div><div class="power-mid"></div></div>
+    <div class="power-label">lines</div>
+  </div>
+  <div class="score score-o"><span id="scoreO" class="score-num">0</span><span class="mark mark-o">O</span></div>
+</header>
+
+<main id="sceneWrap" class="stage">
+  <div class="title-chip">🌪️ Tic-Tac-Tornado</div>
+  <div id="statusText" class="status">X to play</div>
+  <div id="errBox" class="err" style="display:none"></div>
+</main>
+
+<footer class="controls">
+  <div class="seg" role="group" aria-label="Opponent">
+    <button id="modePlayer" type="button" aria-pressed="false">Vs Player</button>
+    <button id="modeCpu" type="button" aria-pressed="true">Vs CPU</button>
+  </div>
+  <div id="diffRow" class="seg" role="group" aria-label="CPU difficulty">
+    <button id="diffEasy" type="button" aria-pressed="true">Easy</button>
+    <button id="diffHard" type="button" aria-pressed="false">Hard</button>
+  </div>
+  <button id="btnReset" class="reset" type="button">Reset</button>
+</footer>
+<div class="version">v2.0.2</div>
+<button id="updateBanner" class="update-banner" type="button" style="display:none">New version ready — tap to update</button>
+
+<script src="three.js?v=2.0.2"></script>
+<script src="game-state.js?v=2.0.2"></script>
+<script src="audio.js?v=2.0.2"></script>
+<script src="scene.js?v=2.0.2"></script>
+<script src="boards-ui.js?v=2.0.2"></script>
+<script src="game-flow.js?v=2.0.2"></script>
+<script src="animation.js?v=2.0.2"></script>
+<script src="controls.js?v=2.0.2"></script>
+</body>
+</html>
